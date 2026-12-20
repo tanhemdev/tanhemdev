@@ -7,8 +7,8 @@ junior at uc berkeley studying cognitive science + data science
 shortening the distance between thinking, building, testing, and learning
 
 ```txt
-~> currently pm intern at lennox, built competitive specs across 150+ SKUs + pipelines that cut analysis turnaround 60%
-~> prev ai product at kaiser permanente, scoped 3 ML features into production from 12+ clinician interviews
+~> currently ai product at kaiser permanente, scoped 3 ML features into production from 12+ clinician interviews
+~> prev pm intern at lennox, built competitive specs across 150+ SKUs + pipelines that cut analysis turnaround 60%
 ~> adobe student ambassador at berkeley (1 of 5 selected), running ai-first product workshops
 ~> co-founder of tan-1 (glucose alerts built for my twin sister tanisha, flags 97% of lows ~21 min early in simulation) + curb (peer marketplace, 127 items listed in its first move-out pilot)
 ~> building in public: tan-1, curb, lyricsync and neurolearner, each with a live demo, tests and ci
